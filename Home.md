@@ -1,0 +1,7 @@
+Welcome to the BizPal_HyperledgerFabric wiki!
+
+We are developing a one-stop-shop for Business registrations, permits and licenses through the BizPal interface. Currently, the CMS provides information and documents for registration. The project plan includes integrating the backend with Government of Canada Federal and Provincial Nodes, completing approvals and creating an immutable, secure, real-time registration record ledgers, which are deployed on the permissioned Hyperledger Fabric framework. The various modules under design and development include: 
+1. The Managed Services module - Whitelists private members into the permissioned network, which would include Municipalities, Provinces and Federal government nodes.
+2. The Ordering Service module - Creates a time-stamped signature for approved permits, licenses and registration applications
+3. Smart Contract module - Creates a smart contract which automates and approves the user application basis provincial and federal rules, regulations and stipulations
+4. Distributed Ledger Technology(DLT) - Records the approved registration records as real-time, secure and immutable single source of truth. Each node/block update would allow real-time updated view simultaneously to white-listed members of the permissioned network.Implementation using Hyperledger Fabric framework.
